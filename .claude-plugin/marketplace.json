@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "supraprompt-plugins",
+  "owner": { "name": "SupraPrompt.ai", "email": "jon@supraprompt.ai" },
+  "description": "Official SupraPrompt.ai plugins — connect the SupraPrompt MCP to Claude to turn rough briefs into precision PMM AI Briefings.",
+  "metadata": { "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "supraprompt",
+      "source": "./plugins/supraprompt",
+      "displayName": "SupraPrompt.ai",
+      "description": "Elevate rough briefs into structured SupraPrompt AI Briefings for battle cards, positioning, launch messaging, buyer personas and more — straight from your Claude session. Requires a paid SupraPrompt.ai plan.",
+      "version": "1.0.0",
+      "author": { "name": "SupraPrompt.ai", "email": "jon@supraprompt.ai" },
+      "homepage": "https://supraprompt.ai",
+      "repository": "https://github.com/jon933/supraprompt-plugins",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["pmm", "product-marketing", "battle-cards", "positioning", "competitive-intel", "supraprompt"]
+    }
+  ]
+}
