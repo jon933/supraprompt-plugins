@@ -5,14 +5,18 @@ SupraPrompt MCP to Claude and turn rough briefs into precision PMM AI Briefings.
 
 ## Install
 
-```
-/plugin marketplace add jon933/supraprompt-plugins
-/plugin install supraprompt@supraprompt-plugins
-```
+1. Create an API key at [supraprompt.ai/mcp](https://supraprompt.ai/mcp) and set it as
+   `SUPRAPROMPT_API_KEY` in your environment.
+2. Add the marketplace and install:
 
-Authentication is handled automatically via SupraPrompt's OAuth discovery — sign in with your paid
-account and authorize. See [`plugins/supraprompt/README.md`](plugins/supraprompt/README.md) for full
-usage.
+   ```
+   /plugin marketplace add jon933/supraprompt-plugins
+   /plugin install supraprompt@supraprompt-plugins
+   ```
+
+Authentication uses your API key (`Authorization: Bearer ${SUPRAPROMPT_API_KEY}`), so it works the
+same in Claude Desktop, Claude Code, and Claude Cowork — no browser redirect or re-auth. See
+[`plugins/supraprompt/README.md`](plugins/supraprompt/README.md) for full setup and usage.
 
 > Requires a paid SupraPrompt.ai plan. The free tier is web-app only.
 

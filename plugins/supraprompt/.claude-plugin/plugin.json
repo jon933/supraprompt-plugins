@@ -3,13 +3,17 @@
   "name": "supraprompt",
   "displayName": "SupraPrompt.ai",
   "description": "Elevate rough briefs into structured SupraPrompt AI Briefings for battle cards, positioning, launch messaging, buyer personas and more — straight from your Claude session. Requires a paid SupraPrompt.ai plan.",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": { "name": "SupraPrompt.ai", "email": "jon@supraprompt.ai" },
   "homepage": "https://supraprompt.ai",
   "repository": "https://github.com/jon933/supraprompt-plugins",
   "license": "MIT",
   "keywords": ["pmm", "product-marketing", "battle-cards", "positioning", "competitive-intel", "supraprompt"],
   "mcpServers": {
-    "supraprompt": { "type": "http", "url": "https://supraprompt.ai/api/mcp" }
+    "supraprompt": {
+      "type": "http",
+      "url": "https://supraprompt.ai/api/mcp",
+      "headers": { "Authorization": "Bearer ${SUPRAPROMPT_API_KEY}" }
+    }
   }
 }
